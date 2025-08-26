@@ -1,0 +1,6 @@
+✅ User enters text
+✅ Select source & target language
+✅ Translates via API
+✅ Displays translation
+✅ Copy button
+✅ Text-to-Speech (browser-based)
